@@ -1,0 +1,8 @@
+{
+  "name": "INVENTARI COANEGRA",
+  "description": "Professional inventory management system with real-time Google Sheets sync, photo support, and price tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
